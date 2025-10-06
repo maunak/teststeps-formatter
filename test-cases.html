@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test HTML Files</title>
+</head>
+<body>
+    <h1>Test HTML Files for Debugging</h1>
+    
+    <h2>Test Case 1: Simple Steps</h2>
+    <pre>
+&lt;steps id="0" last="1"&gt;
+&lt;step id="1" type="ActionStep"&gt;
+&lt;parameterizedString isformatted="true"&gt;Test Action&lt;/parameterizedString&gt;
+&lt;description/&gt;
+&lt;/step&gt;
+&lt;/steps&gt;
+    </pre>
+    
+    <h2>Test Case 2: Encoded Content</h2>
+    <pre>
+\u003Csteps id="0" last="1"\u003E\u003Cstep id="1" type="ActionStep"\u003E\u003CparameterizedString isformatted="true"\u003ETest Action\u003C/parameterizedString\u003E\u003Cdescription/\u003E\u003C/step\u003E\u003C/steps\u003E
+    </pre>
+    
+    <h2>Instructions</h2>
+    <ol>
+        <li>Copy the content above (either test case)</li>
+        <li>Paste it into the HTML formatter tool</li>
+        <li>Click "Format Text" to see if it works</li>
+        <li>Use the "Debug" button to see detailed information</li>
+    </ol>
+    
+    <h2>Troubleshooting Empty Content</h2>
+    <p>If your files appear empty:</p>
+    <ul>
+        <li>Check the file encoding (should be UTF-8)</li>
+        <li>Verify the file actually contains content</li>
+        <li>Try opening the file in a text editor first</li>
+        <li>Use the Debug panel to see what's being read</li>
+    </ul>
+</body>
+</html>
